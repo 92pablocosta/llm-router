@@ -8,11 +8,11 @@ def avaliar_mensagem(texto: str) -> str:
 
 def escolher_modelo(complexidade: str):
     if complexidade == 'simples':
-        return 'Escolher modelo barato'
+        return 'modelo_economico'
     
-    return 'Escolher modelo de fronteira'
+    return 'modelo_avancado'
 
-def chamar_modelo(modelo, prompt):
+def chamar_modelo(modelo: str, prompt: str) -> str:
     pass
 
 
