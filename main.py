@@ -1,10 +1,18 @@
-def avaliar_mensagem(texto: str):
-    pass
+def avaliar_mensagem(texto: str) -> str:
+    quantidade_palavras = len(texto.split())
+
+    if quantidade_palavras <= 20:
+        return 'simples'
+    else:
+        return 'complexa'
 
 def escolher_modelo(complexidade: str):
-    pass
+    if complexidade == 'simples':
+        return 'Escolher modelo barato'
+    
+    return 'Escolher modelo de fronteira'
 
-def chamar_modelo():
+def chamar_modelo(modelo, prompt):
     pass
 
 
@@ -14,7 +22,9 @@ if not prompt:
     print("A mensagem não pode ser vazia.")
 else:
     complexidade = avaliar_mensagem(prompt)
-    print("Escolher o modelo adequado.")
-    print("Chamar API do modelo.")
-    print("Retornar resposta.")
+    modelo = escolher_modelo(complexidade)
+    # print("Chamar API do modelo.")
+    # print("Retornar resposta.")
 
+    print(complexidade)
+    print(modelo)
