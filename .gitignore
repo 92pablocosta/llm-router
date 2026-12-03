@@ -11,3 +11,6 @@ wheels/
 
 # Environmnet Variables
 .env
+
+# OpenRouter json reponse (for better visualization)
+resposta.json
